@@ -25,7 +25,7 @@
         "observation:signal:convergent-corrections:active-scan-authorization-gate",
         "observation:signal:novelty:active-scan-authorization-gate"
       ],
-      "explicit_human_validation": false,
+      "explicit_human_validation": true,
       "id": "hypothesis:active-scan-authorization-gate",
       "pattern_key": "active-scan-authorization-gate",
       "source_records": [
@@ -35,7 +35,13 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis"
+      "type": "hypothesis",
+      "approval": {
+        "approved": true,
+        "source": "human",
+        "actor": "john-doe",
+        "approved_at": "2026-12-01T10:50:00Z"
+      }
     },
     {
       "confirmations": 0,
@@ -43,7 +49,7 @@
         "observation:signal:convergent-corrections:secrets-in-worktree",
         "observation:signal:novelty:secrets-in-worktree"
       ],
-      "explicit_human_validation": false,
+      "explicit_human_validation": true,
       "id": "hypothesis:secrets-in-worktree",
       "pattern_key": "secrets-in-worktree",
       "source_records": [
@@ -53,7 +59,13 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis"
+      "type": "hypothesis",
+      "approval": {
+        "approved": true,
+        "source": "human",
+        "actor": "john-doe",
+        "approved_at": "2026-12-01T10:50:00Z"
+      }
     },
     {
       "confirmations": 0,
@@ -61,7 +73,7 @@
         "observation:signal:convergent-corrections:unhashed-root-install",
         "observation:signal:novelty:unhashed-root-install"
       ],
-      "explicit_human_validation": false,
+      "explicit_human_validation": true,
       "id": "hypothesis:unhashed-root-install",
       "pattern_key": "unhashed-root-install",
       "source_records": [
@@ -71,7 +83,13 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis"
+      "type": "hypothesis",
+      "approval": {
+        "approved": true,
+        "source": "human",
+        "actor": "john-doe",
+        "approved_at": "2026-12-01T10:50:00Z"
+      }
     },
     {
       "confirmations": 0,
@@ -79,7 +97,7 @@
         "observation:signal:convergent-corrections:vendor-as-read-only-corpus",
         "observation:signal:novelty:vendor-as-read-only-corpus"
       ],
-      "explicit_human_validation": false,
+      "explicit_human_validation": true,
       "id": "hypothesis:vendor-as-read-only-corpus",
       "pattern_key": "vendor-as-read-only-corpus",
       "source_records": [
@@ -89,7 +107,13 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis"
+      "type": "hypothesis",
+      "approval": {
+        "approved": true,
+        "source": "human",
+        "actor": "john-doe",
+        "approved_at": "2026-12-01T10:50:00Z"
+      }
     }
   ],
   "mistakes": [],
