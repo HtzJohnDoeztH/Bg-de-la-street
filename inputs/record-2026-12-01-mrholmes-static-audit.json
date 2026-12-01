@@ -1,0 +1,71 @@
+{
+  "protocol": "aef.record.submit/v1",
+  "record_id": "audit-2026-12-01-mrholmes-static",
+  "recorded_at": "2026-12-01T10:30:00Z",
+  "declared_by": {
+    "kind": "agent",
+    "identifier": "opencode"
+  },
+  "payload": {
+    "context": "Read-only static inspection of the local Mr.Holmes clone (upstream Lucksi/Mr.Holmes, GPLv3, version T.G.D-1.0.4) to decide whether it is a usable OSINT corpus for Bg de la street. Nothing was executed: no sudo, no Tor, no PHP GUI, no network. Presence of credential/configuration files was noted by name only; their contents were not opened.",
+    "actions": [
+      {
+        "action": "inspect the repository tree, README and launchers without executing them"
+      },
+      {
+        "action": "enumerate OSINT modules and bundled site lists"
+      },
+      {
+        "action": "review requirements.txt and install.sh for supply-chain surface"
+      },
+      {
+        "action": "check git status and detect duplicated/vendored content"
+      }
+    ],
+    "outcomes": [
+      {
+        "outcome": "the tool is an OSINT toolkit: username, email, phone and website search, dorks, Tor via stem, WHOIS, port scanner, PHP GUI with login, PDF reports and QR codes"
+      },
+      {
+        "outcome": "requirements.txt mixes exact pins with floating minimums (requests>=2.31.0, stem>=1.4.0) and carries no hashes; install.sh runs sudo pip3 install -r requirements.txt plus apt-get installs as root"
+      },
+      {
+        "outcome": "a nested duplicate tree at Mr.Holmes/Mr.Holmes is untracked and roughly 16M; total clone is about 32M"
+      },
+      {
+        "outcome": "sensitive untracked files are present by name only: GUI/Credentials/Login.json, GUI/Credentials/Users.json, Configuration/Configuration.ini"
+      },
+      {
+        "outcome": "usable as a static OSINT corpus and audit target; not to be executed blindly given root installs, Tor and active port scanning"
+      }
+    ],
+    "incidents": [],
+    "evidence": [
+      {
+        "kind": "local-corpus",
+        "path": "~/Mr.Holmes",
+        "access": "read-only static inspection; not executed"
+      },
+      {
+        "kind": "file",
+        "path": "~/Mr.Holmes/requirements.txt",
+        "note": "mixed pins and floating minimums; no hashes"
+      },
+      {
+        "kind": "file",
+        "path": "~/Mr.Holmes/install.sh",
+        "note": "sudo pip3 install and apt-get install"
+      },
+      {
+        "kind": "directory",
+        "path": "~/Mr.Holmes/Core",
+        "note": "Searcher*.py, Dork.py, E_Mail.py, Port_Scanner.py, PDF_Converter.py, Decoder.py"
+      },
+      {
+        "kind": "directory",
+        "path": "~/Mr.Holmes/Site_lists",
+        "note": "Username, E-Mail, Phone, Websites, Dorks"
+      }
+    ]
+  }
+}
