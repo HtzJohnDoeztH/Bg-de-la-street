@@ -13,3 +13,26 @@ Python runtime for this project: see `docs/runtime.md`. Prefer `aef doctor` befo
 
 This file is guidance only. It is not permission, authority, or technical enforcement.
 <!-- AEF:AGENTS:END -->
+
+## Projet — mémo de reprise (hors bloc géré par AEF)
+
+**Identité** : « Bg de la street » = agent OSINT progressif gouverné par AEF 2.0.0 (L1→L5).
+**But** : collecter des preuves OSINT publiques (R0), les versionner, apprendre par signaux, et ne gagner en autonomie que par des promotions signées par l'humain.
+
+**État au 2026-12-01** : niveau L1, 0 XP, 0 cas, trust null ; 3 records ; 11 signaux / 11 observations / 5 hypothèses (4 validées) ; 0 règle ; 3 connecteurs R0 ; P0+P1 livrés (garde-fous, driver), P2–P5 à faire.
+
+**Commandes**
+- `./tools/ci.sh` : tests + secret scan + `aef audit` + `aef doctor`
+- `python3 tools/train.py --task <json> [--reward N] [--dry-run]`
+- `python3 tools/decide.py [--prepare|--list]` puis `python3 tools/approve.py approvals/pending.json` (humain) puis `aef evaluate --decisions approvals/aef-evaluate.json`
+- `python3 tools/preflight.py --kind domain --target <domaine> --risk <R0..R4>`
+- `python3 tools/secret_scan.py --all`
+
+**Invariants**
+- Données publiques uniquement (`policy/scope.json`, R0) ; toute hausse de risque exige une autorisation signée avec `expires_at`.
+- L'agent ne signe jamais une promotion et ne remplit jamais un bloc `approval` ; seul l'utilisateur tape `approve` (ou `--yes` dans un sandbox jetable).
+- `Mr.Holmes/` = corpus tiers en lecture seule, jamais exécuté (sudo/Tor/PHP).
+- `.agent/records/` est append-only ; l'état passe par les outils, pas par édition manuelle.
+- Le lock AEF est un `flock` : la présence du fichier ne bloque rien, `tools/workspace_lock.py` sonde le verrou réel.
+
+**Suite** : P2 connecteurs + pipeline évidence ; P3 banc PyPI/domaines/profils ; P4 signaux réels + règles ; P5 calibration.
