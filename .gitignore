@@ -1,3 +1,10 @@
 # AEF runtime workspace locks — do not commit.
 .aef-workspace-mutation.lock
 .agent/state/.workspace-mutation.lock
+
+# Generated / local runtime data — do not commit.
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+runs/

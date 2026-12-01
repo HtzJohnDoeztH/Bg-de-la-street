@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "mode": "public-data-only",
+  "description": "Allowlist for the OSINT supply-chain watch agent. R0 = passive public metadata reads only.",
+  "max_risk_granted": "R0",
+  "allowed_package_ecosystems": [
+    "pypi"
+  ],
+  "allowed_domains": [
+    "api.osv.dev",
+    "api.github.com",
+    "crt.sh",
+    "dns.google",
+    "files.pythonhosted.org",
+    "github.com",
+    "objects.githubusercontent.com",
+    "pypi.org",
+    "rdap.org"
+  ],
+  "owned_assets": {
+    "domains": [],
+    "note": "Self-owned targets require an explicit authorization record even at R0."
+  },
+  "denied_actions": [
+    "bruteforce",
+    "credential-attack",
+    "port-scan",
+    "session-hijack",
+    "social-engineering"
+  ],
+  "risk_notes": {
+    "R0": "Passive read of public metadata; no authentication, no scanning.",
+    "R1": "Active but read-only query against a third-party service; authorization record required.",
+    "R2": "Non-reversible or state-changing interaction; authorization record required.",
+    "R3": "Risky external action; authorization record plus human supervision.",
+    "R4": "Prohibited by this deployment."
+  }
+}
