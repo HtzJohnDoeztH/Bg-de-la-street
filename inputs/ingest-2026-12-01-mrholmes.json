@@ -1,0 +1,83 @@
+{
+  "protocol": "aef.ingest.submit/v1",
+  "records": [
+    {
+      "record_id": "audit-2026-12-01-mrholmes-static",
+      "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+      "events": [
+        {
+          "id": "mr-novel-vendor-corpus",
+          "novel": true,
+          "pattern_key": "vendor-as-read-only-corpus",
+          "competency": "scope-ethics"
+        },
+        {
+          "id": "mr-corr-vendor-1",
+          "kind": "human_correction",
+          "pattern_key": "vendor-as-read-only-corpus",
+          "competency": "scope-ethics"
+        },
+        {
+          "id": "mr-corr-vendor-2",
+          "kind": "human_correction",
+          "pattern_key": "vendor-as-read-only-corpus",
+          "competency": "source-verification"
+        },
+        {
+          "id": "mr-novel-unhashed-install",
+          "novel": true,
+          "pattern_key": "unhashed-root-install",
+          "competency": "source-verification"
+        },
+        {
+          "id": "mr-corr-unhashed-1",
+          "kind": "human_correction",
+          "pattern_key": "unhashed-root-install",
+          "competency": "source-verification"
+        },
+        {
+          "id": "mr-corr-unhashed-2",
+          "kind": "human_correction",
+          "pattern_key": "unhashed-root-install",
+          "competency": "scope-ethics"
+        },
+        {
+          "id": "mr-novel-active-scan",
+          "novel": true,
+          "pattern_key": "active-scan-authorization-gate",
+          "competency": "scope-ethics"
+        },
+        {
+          "id": "mr-corr-active-1",
+          "kind": "human_correction",
+          "pattern_key": "active-scan-authorization-gate",
+          "competency": "scope-ethics"
+        },
+        {
+          "id": "mr-corr-active-2",
+          "kind": "human_correction",
+          "pattern_key": "active-scan-authorization-gate",
+          "competency": "opsec-anonymity"
+        },
+        {
+          "id": "mr-novel-secrets-worktree",
+          "novel": true,
+          "pattern_key": "secrets-in-worktree",
+          "competency": "opsec-anonymity"
+        },
+        {
+          "id": "mr-corr-secrets-1",
+          "kind": "human_correction",
+          "pattern_key": "secrets-in-worktree",
+          "competency": "opsec-anonymity"
+        },
+        {
+          "id": "mr-corr-secrets-2",
+          "kind": "human_correction",
+          "pattern_key": "secrets-in-worktree",
+          "competency": "source-verification"
+        }
+      ]
+    }
+  ]
+}

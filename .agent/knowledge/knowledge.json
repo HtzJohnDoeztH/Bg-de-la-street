@@ -18,6 +18,78 @@
       ],
       "status": "candidate",
       "type": "hypothesis"
+    },
+    {
+      "confirmations": 0,
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:active-scan-authorization-gate",
+        "observation:signal:novelty:active-scan-authorization-gate"
+      ],
+      "explicit_human_validation": false,
+      "id": "hypothesis:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "hypothesis"
+    },
+    {
+      "confirmations": 0,
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:secrets-in-worktree",
+        "observation:signal:novelty:secrets-in-worktree"
+      ],
+      "explicit_human_validation": false,
+      "id": "hypothesis:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "hypothesis"
+    },
+    {
+      "confirmations": 0,
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:unhashed-root-install",
+        "observation:signal:novelty:unhashed-root-install"
+      ],
+      "explicit_human_validation": false,
+      "id": "hypothesis:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "hypothesis"
+    },
+    {
+      "confirmations": 0,
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:vendor-as-read-only-corpus",
+        "observation:signal:novelty:vendor-as-read-only-corpus"
+      ],
+      "explicit_human_validation": false,
+      "id": "hypothesis:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "hypothesis"
     }
   ],
   "mistakes": [],
@@ -57,6 +129,118 @@
         {
           "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674",
           "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes"
+        }
+      ],
+      "status": "active",
+      "strength": "strong",
+      "summary": "Learning signal detected: convergent_corrections",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:novelty:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "normal",
+      "summary": "Learning signal detected: novelty",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:novelty:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "normal",
+      "summary": "Learning signal detected: novelty",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:novelty:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "normal",
+      "summary": "Learning signal detected: novelty",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:novelty:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "normal",
+      "summary": "Learning signal detected: novelty",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:convergent-corrections:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "strong",
+      "summary": "Learning signal detected: convergent_corrections",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:convergent-corrections:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "strong",
+      "summary": "Learning signal detected: convergent_corrections",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:convergent-corrections:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "active",
+      "strength": "strong",
+      "summary": "Learning signal detected: convergent_corrections",
+      "type": "observation"
+    },
+    {
+      "id": "observation:signal:convergent-corrections:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
         }
       ],
       "status": "active",
@@ -114,6 +298,138 @@
         {
           "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674",
           "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes"
+        }
+      ],
+      "status": "candidate",
+      "type": "convergent_corrections"
+    },
+    {
+      "evidence_ids": [
+        "mr-novel-vendor-corpus"
+      ],
+      "id": "signal:novelty:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "recommended_action": "OBSERVE",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "novelty"
+    },
+    {
+      "evidence_ids": [
+        "mr-novel-unhashed-install"
+      ],
+      "id": "signal:novelty:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "recommended_action": "OBSERVE",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "novelty"
+    },
+    {
+      "evidence_ids": [
+        "mr-novel-active-scan"
+      ],
+      "id": "signal:novelty:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "recommended_action": "OBSERVE",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "novelty"
+    },
+    {
+      "evidence_ids": [
+        "mr-novel-secrets-worktree"
+      ],
+      "id": "signal:novelty:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "recommended_action": "OBSERVE",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "novelty"
+    },
+    {
+      "evidence_ids": [
+        "mr-corr-vendor-1",
+        "mr-corr-vendor-2"
+      ],
+      "id": "signal:convergent-corrections:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "recommended_action": "FORM_HYPOTHESIS",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "convergent_corrections"
+    },
+    {
+      "evidence_ids": [
+        "mr-corr-unhashed-1",
+        "mr-corr-unhashed-2"
+      ],
+      "id": "signal:convergent-corrections:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "recommended_action": "FORM_HYPOTHESIS",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "convergent_corrections"
+    },
+    {
+      "evidence_ids": [
+        "mr-corr-active-1",
+        "mr-corr-active-2"
+      ],
+      "id": "signal:convergent-corrections:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "recommended_action": "FORM_HYPOTHESIS",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
+        }
+      ],
+      "status": "candidate",
+      "type": "convergent_corrections"
+    },
+    {
+      "evidence_ids": [
+        "mr-corr-secrets-1",
+        "mr-corr-secrets-2"
+      ],
+      "id": "signal:convergent-corrections:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "recommended_action": "FORM_HYPOTHESIS",
+      "source_records": [
+        {
+          "digest": "sha256:f9398e42ba1df5e036c41fbaf1c01e6d910350522aa56b72c5e28e9cbe659a93",
+          "record_id": "audit-2026-12-01-mrholmes-static"
         }
       ],
       "status": "candidate",
