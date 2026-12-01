@@ -1,0 +1,41 @@
+{
+  "declared_by": {
+    "identifier": "opencode",
+    "kind": "agent"
+  },
+  "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674",
+  "payload": {
+    "actions": [
+      {
+        "action": "review dependency pinning policy"
+      },
+      {
+        "action": "compare lockfile hashes against resolved artifacts"
+      }
+    ],
+    "context": "Working note that seeds the dependency-hygiene competency. Recurring public supply-chain advisories (notably PyPI typosquat and dependency-confusion campaigns) keep showing one failure mode: unpinned or hash-less dependency resolution silently accepts a malicious or substituted package. This is a pattern note, not a verified incident report; no specific advisory identifier is asserted.",
+    "evidence": [
+      {
+        "kind": "advisory-pattern",
+        "note": "recurring class; no specific advisory id asserted",
+        "topic": "pypi-typosquat-dependency-confusion"
+      },
+      {
+        "kind": "control",
+        "name": "hash-pinned dependencies"
+      }
+    ],
+    "incidents": [],
+    "outcomes": [
+      {
+        "outcome": "pinning versions alone does not prevent registry-side substitution"
+      },
+      {
+        "outcome": "hash-verified pins close the substitution gap"
+      }
+    ]
+  },
+  "protocol": "aef.record/v1",
+  "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes",
+  "recorded_at": "2026-12-01T09:05:00Z"
+}

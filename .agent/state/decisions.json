@@ -1,0 +1,10 @@
+{
+  "decisions": [
+    {
+      "id": "decision.role.primary.v1",
+      "source": "human-confirmed",
+      "status": "resolved",
+      "value": "supplychain-veille-agent"
+    }
+  ]
+}

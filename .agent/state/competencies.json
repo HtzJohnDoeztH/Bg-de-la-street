@@ -1,0 +1,122 @@
+{
+  "dependency-hygiene": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "dependency-hygiene",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Dependency hygiene and supply-chain pinning",
+    "trust": null,
+    "xp": 0
+  },
+  "domain-recon": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "domain-recon",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Domain and infrastructure recon (passive)",
+    "trust": null,
+    "xp": 0
+  },
+  "email-investigation": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "email-investigation",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Email investigation (public exposure)",
+    "trust": null,
+    "xp": 0
+  },
+  "google-dorking": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "google-dorking",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Search-engine dorking",
+    "trust": null,
+    "xp": 0
+  },
+  "opsec-anonymity": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "opsec-anonymity",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "OPSEC and request hygiene",
+    "trust": null,
+    "xp": 0
+  },
+  "osint-reporting": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "osint-reporting",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "OSINT reporting and evidence handling",
+    "trust": null,
+    "xp": 0
+  },
+  "phone-lookup": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "phone-lookup",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Phone metadata lookup (public)",
+    "trust": null,
+    "xp": 0
+  },
+  "scope-ethics": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "scope-ethics",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Scope, legality and ethics gate",
+    "trust": null,
+    "xp": 0
+  },
+  "source-verification": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "source-verification",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Source verification and corroboration",
+    "trust": null,
+    "xp": 0
+  },
+  "username-enumeration": {
+    "cases": 0,
+    "complex_cases": 0,
+    "id": "username-enumeration",
+    "level": "L1",
+    "probation": false,
+    "recent_significant_errors": 0,
+    "source": "declared",
+    "title": "Username enumeration (passive)",
+    "trust": null,
+    "xp": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "protocol": "aef.competency.declare.submit/v1",
+  "competency_id": "opsec-anonymity",
+  "title": "OPSEC and request hygiene",
+  "scope": "Attribution-aware collection hygiene: proxy/Tor policy, request pacing and logging discipline.",
+  "limits": "Advisory only. Do not evade lawful oversight. Comply with local law and platform terms. No operational anonymity for illegal activity.",
+  "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+  "records": [
+    {
+      "record_id": "charter-2026-12-01-osint-scope",
+      "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e"
+    }
+  ],
+  "decision": {
+    "source": "human",
+    "actor": "john-doe",
+    "decided_at": "2026-12-01T10:10:00Z",
+    "approved": true
+  }
+}

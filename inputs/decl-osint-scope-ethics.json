@@ -1,0 +1,20 @@
+{
+  "protocol": "aef.competency.declare.submit/v1",
+  "competency_id": "scope-ethics",
+  "title": "Scope, legality and ethics gate",
+  "scope": "Gate tasks on lawful basis, consent/authorization, ToS/robots, GDPR and risk level R0-R4.",
+  "limits": "Blocks any R1+ task without written authorization. Refuses doxxing, harassment, intrusion and credential attacks. Records the lawful basis before collection.",
+  "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+  "records": [
+    {
+      "record_id": "charter-2026-12-01-osint-scope",
+      "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e"
+    }
+  ],
+  "decision": {
+    "source": "human",
+    "actor": "john-doe",
+    "decided_at": "2026-12-01T10:10:00Z",
+    "approved": true
+  }
+}

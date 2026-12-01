@@ -1,0 +1,10 @@
+{
+  "history": [],
+  "policy": {
+    "every_tasks": null,
+    "interval_days": null,
+    "mode": "adaptive"
+  },
+  "promotion_recommendations": [],
+  "schema_version": "1.0.0"
+}

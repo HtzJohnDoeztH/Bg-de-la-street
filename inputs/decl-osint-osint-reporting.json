@@ -1,0 +1,20 @@
+{
+  "protocol": "aef.competency.declare.submit/v1",
+  "competency_id": "osint-reporting",
+  "title": "OSINT reporting and evidence handling",
+  "scope": "Produce evidence-grade reports with citations, confidence levels, redaction and chain of custody.",
+  "limits": "Redact personal data. No doxxing. Mark confidence and limitations. Separate verified facts from hypotheses.",
+  "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+  "records": [
+    {
+      "record_id": "charter-2026-12-01-osint-scope",
+      "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e"
+    }
+  ],
+  "decision": {
+    "source": "human",
+    "actor": "john-doe",
+    "decided_at": "2026-12-01T10:10:00Z",
+    "approved": true
+  }
+}

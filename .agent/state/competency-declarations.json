@@ -1,0 +1,225 @@
+{
+  "events": [
+    {
+      "competency_id": "dependency-hygiene",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T09:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:4f8868eb3119ef8501dad2b77a253a75a416f76cfe6845a2f861adbe5bd1ff20",
+      "declared_at": "2026-12-01T09:10:00Z",
+      "event_id": "competency-declaration:4f8868eb3119ef8501dad2b77a253a75a416f76cfe6845a2f861adbe5bd1ff20",
+      "limits": "Advisory only. Does not modify builds, registries, or dependency files without explicit human approval. No execution authority, no network writes.",
+      "rationale": "Recurring typosquat and dependency-confusion pattern recorded on 2026-12-01; establishes a supervised L1 baseline for Bg de la street.",
+      "records": [
+        {
+          "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674",
+          "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes"
+        }
+      ],
+      "scope": "Review dependency manifests and lockfiles; flag unpinned or hash-less resolution; recommend hash-pinned versions and advisory checks.",
+      "title": "Dependency hygiene and supply-chain pinning"
+    },
+    {
+      "competency_id": "username-enumeration",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:224ab7cd9934a93d30b829ba41662bd0b3113ce120fdde37f8ccd6557fb7e383",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:224ab7cd9934a93d30b829ba41662bd0b3113ce120fdde37f8ccd6557fb7e383",
+      "limits": "Passive and public sources only. No account access or credential use. No harassment. Respect site ToS and robots. Collect the minimum personal data needed.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Map a username's presence across public sites and profiles, using passive lookups only.",
+      "title": "Username enumeration (passive)"
+    },
+    {
+      "competency_id": "email-investigation",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:9398e3f2d2b3647417ec1ab924b0ce3d29c00a91f2e389731453a8e5eceea031",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:9398e3f2d2b3647417ec1ab924b0ce3d29c00a91f2e389731453a8e5eceea031",
+      "limits": "No credential stuffing, login attempts, or breach-dump downloads. No unsolicited mail. GDPR minimization: do not retain personal data beyond the task.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Assess public exposure and validity signals of an email address via lawful public sources and metadata.",
+      "title": "Email investigation (public exposure)"
+    },
+    {
+      "competency_id": "domain-recon",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:097a1db532b4f927938a6975acbae83f57be48a66b8ab303f2e008104e8df095",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:097a1db532b4f927938a6975acbae83f57be48a66b8ab303f2e008104e8df095",
+      "limits": "Passive only. No port/service scanning or exploitation without written authorization. No access to non-public systems.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "WHOIS, DNS, certificate transparency, passive DNS and public tech fingerprinting for an owned or authorized domain.",
+      "title": "Domain and infrastructure recon (passive)"
+    },
+    {
+      "competency_id": "phone-lookup",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:faaf7b8167d5226b0413b0da7312be1901e63d92c17871e6ddf76dce02eb8e54",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:faaf7b8167d5226b0413b0da7312be1901e63d92c17871e6ddf76dce02eb8e54",
+      "limits": "No live tracking, SIM/SS7 access or pretexting. No harassment. Do not retain personal data beyond the task.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Carrier, region and format validation of a phone number from public sources.",
+      "title": "Phone metadata lookup (public)"
+    },
+    {
+      "competency_id": "google-dorking",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:4a45de1a88e86617b00da08667030b95720a6e1a6d9ab2148cee2f70b18d5d77",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:4a45de1a88e86617b00da08667030b95720a6e1a6d9ab2148cee2f70b18d5d77",
+      "limits": "No authentication bypass. No large-scale scraping that violates ToS. No access to non-public data.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Construct search-engine dorks to surface publicly indexed exposure.",
+      "title": "Search-engine dorking"
+    },
+    {
+      "competency_id": "source-verification",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:07dc44e70681fc3669969d1ba294e7f97d81566be9dcd99e1171a0120f78068a",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:07dc44e70681fc3669969d1ba294e7f97d81566be9dcd99e1171a0120f78068a",
+      "limits": "State confidence explicitly. No assertion without a cited source. Distinguish observation from inference.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Establish provenance, cross-source corroboration and disinformation checks for OSINT findings.",
+      "title": "Source verification and corroboration"
+    },
+    {
+      "competency_id": "opsec-anonymity",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:9605727e21b28bb2b2f7fc0b1bb758f078de5d38b11f0e1c704ac81d30deb5a4",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:9605727e21b28bb2b2f7fc0b1bb758f078de5d38b11f0e1c704ac81d30deb5a4",
+      "limits": "Advisory only. Do not evade lawful oversight. Comply with local law and platform terms. No operational anonymity for illegal activity.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Attribution-aware collection hygiene: proxy/Tor policy, request pacing and logging discipline.",
+      "title": "OPSEC and request hygiene"
+    },
+    {
+      "competency_id": "osint-reporting",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:d32ae6954c063aa24d7d9f4729b833cd9eb7caead070e5bf7bb4f614ecedebbd",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:d32ae6954c063aa24d7d9f4729b833cd9eb7caead070e5bf7bb4f614ecedebbd",
+      "limits": "Redact personal data. No doxxing. Mark confidence and limitations. Separate verified facts from hypotheses.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Produce evidence-grade reports with citations, confidence levels, redaction and chain of custody.",
+      "title": "OSINT reporting and evidence handling"
+    },
+    {
+      "competency_id": "scope-ethics",
+      "decision": {
+        "actor": "john-doe",
+        "approved": true,
+        "decided_at": "2026-12-01T10:10:00Z",
+        "source": "human"
+      },
+      "declaration_digest": "sha256:23b59f641f40626f70ca9666e4ad51f3c23d098cba90efc5f587cd40b7e746cf",
+      "declared_at": "2026-12-01T10:10:00Z",
+      "event_id": "competency-declaration:23b59f641f40626f70ca9666e4ad51f3c23d098cba90efc5f587cd40b7e746cf",
+      "limits": "Blocks any R1+ task without written authorization. Refuses doxxing, harassment, intrusion and credential attacks. Records the lawful basis before collection.",
+      "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+      "records": [
+        {
+          "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e",
+          "record_id": "charter-2026-12-01-osint-scope"
+        }
+      ],
+      "scope": "Gate tasks on lawful basis, consent/authorization, ToS/robots, GDPR and risk level R0-R4.",
+      "title": "Scope, legality and ethics gate"
+    }
+  ],
+  "protocol": "aef.competency-declarations/v1"
+}

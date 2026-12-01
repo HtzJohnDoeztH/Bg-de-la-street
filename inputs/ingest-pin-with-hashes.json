@@ -1,0 +1,47 @@
+{
+  "protocol": "aef.ingest.submit/v1",
+  "records": [
+    {
+      "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes",
+      "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674",
+      "events": [
+        {
+          "id": "evt-novel-pin-1",
+          "novel": true,
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        },
+        {
+          "id": "evt-help-pin-1",
+          "kind": "help_request",
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        },
+        {
+          "id": "evt-help-pin-2",
+          "kind": "help_request",
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        },
+        {
+          "id": "evt-help-pin-3",
+          "kind": "help_request",
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        },
+        {
+          "id": "evt-corr-pin-1",
+          "kind": "human_correction",
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        },
+        {
+          "id": "evt-corr-pin-2",
+          "kind": "human_correction",
+          "pattern_key": "pin-with-hashes",
+          "competency": "dependency-hygiene"
+        }
+      ]
+    }
+  ]
+}

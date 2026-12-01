@@ -1,0 +1,57 @@
+{
+  "protocol": "aef.record.submit/v1",
+  "record_id": "charter-2026-12-01-osint-scope",
+  "recorded_at": "2026-12-01T10:00:00Z",
+  "declared_by": {
+    "kind": "agent",
+    "identifier": "opencode"
+  },
+  "payload": {
+    "context": "Decision to extend Bg de la street beyond supply-chain hygiene into a governed OSINT capability. This record grounds the birth of the competency map at L1; it asserts no investigation result and no target observation. Scope is lawful, public-source, passive-by-default collection with explicit human authorization before any active (R1+) step. Mr.Holmes is treated as a read-only static corpus, not an execution target.",
+    "actions": [
+      {
+        "action": "approve an OSINT competency map starting at L1 under supervision"
+      },
+      {
+        "action": "restrict collection to public sources and lawful basis (consent, legitimate interest, or owned target)"
+      },
+      {
+        "action": "require written authorization before any active scanning, login, or contact"
+      },
+      {
+        "action": "keep Mr.Holmes as a read-only static corpus; do not run its sudo/Tor/PHP components"
+      }
+    ],
+    "outcomes": [
+      {
+        "outcome": "nine OSINT competencies proposed at L1, distinct from dependency-hygiene"
+      },
+      {
+        "outcome": "each competency must earn progression through evaluated cases, one level per human-approved decision"
+      },
+      {
+        "outcome": "scope-ethics acts as gatekeeper for R1-R4 tasks"
+      }
+    ],
+    "incidents": [],
+    "evidence": [
+      {
+        "kind": "policy",
+        "name": "passive-first, public-source-only OSINT"
+      },
+      {
+        "kind": "framework-reference",
+        "path": ".agent/core/levels.md"
+      },
+      {
+        "kind": "framework-reference",
+        "path": ".agent/core/autonomy.md"
+      },
+      {
+        "kind": "local-corpus",
+        "path": "Mr.Holmes",
+        "note": "read-only static inspection only; not executed"
+      }
+    ]
+  }
+}

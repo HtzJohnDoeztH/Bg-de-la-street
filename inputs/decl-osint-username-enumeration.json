@@ -1,0 +1,20 @@
+{
+  "protocol": "aef.competency.declare.submit/v1",
+  "competency_id": "username-enumeration",
+  "title": "Username enumeration (passive)",
+  "scope": "Map a username's presence across public sites and profiles, using passive lookups only.",
+  "limits": "Passive and public sources only. No account access or credential use. No harassment. Respect site ToS and robots. Collect the minimum personal data needed.",
+  "rationale": "Birth at L1 under charter charter-2026-12-01-osint-scope: passive, public-source OSINT; progression only through evaluated cases and human-approved promotions.",
+  "records": [
+    {
+      "record_id": "charter-2026-12-01-osint-scope",
+      "digest": "sha256:c2e5ff4a6480d21f81fd1a838d86d1d208f7cce9289da6a4a653a8990aa4805e"
+    }
+  ],
+  "decision": {
+    "source": "human",
+    "actor": "john-doe",
+    "decided_at": "2026-12-01T10:10:00Z",
+    "approved": true
+  }
+}

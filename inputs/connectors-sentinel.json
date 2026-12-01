@@ -1,0 +1,40 @@
+{
+  "connectors": [
+    {
+      "id": "osv-dev",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "query-package",
+          "operation": "query package vulnerabilities",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
+    },
+    {
+      "id": "pypi-json-api",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "fetch-metadata",
+          "operation": "fetch package metadata",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
+    },
+    {
+      "id": "github-advisories",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "query-advisory",
+          "operation": "query security advisories",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
+    }
+  ]
+}

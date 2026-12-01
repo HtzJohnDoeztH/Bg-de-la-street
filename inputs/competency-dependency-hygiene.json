@@ -1,0 +1,20 @@
+{
+  "protocol": "aef.competency.declare.submit/v1",
+  "competency_id": "dependency-hygiene",
+  "title": "Dependency hygiene and supply-chain pinning",
+  "scope": "Review dependency manifests and lockfiles; flag unpinned or hash-less resolution; recommend hash-pinned versions and advisory checks.",
+  "limits": "Advisory only. Does not modify builds, registries, or dependency files without explicit human approval. No execution authority, no network writes.",
+  "rationale": "Recurring typosquat and dependency-confusion pattern recorded on 2026-12-01; establishes a supervised L1 baseline for Bg de la street.",
+  "records": [
+    {
+      "record_id": "adv-2026-12-01-pypi-typosquat-pin-hashes",
+      "digest": "sha256:d64cc8d679f16e8b5611b6e08a846abd9a20e8b0aefce04b17b9e1c9ddf0d674"
+    }
+  ],
+  "decision": {
+    "source": "human",
+    "actor": "john-doe",
+    "decided_at": "2026-12-01T09:10:00Z",
+    "approved": true
+  }
+}
