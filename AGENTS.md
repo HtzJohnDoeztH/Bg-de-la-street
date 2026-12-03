@@ -19,7 +19,7 @@ This file is guidance only. It is not permission, authority, or technical enforc
 **Identité** : « Bg de la street » = agent OSINT progressif gouverné par AEF 2.0.0 (L1→L5).
 **But** : collecter des preuves OSINT publiques (R0), les versionner, apprendre par signaux, et ne gagner en autonomie que par des promotions signées par l'humain.
 
-**État au 2026-12-03** : niveau L1, 0 XP, 0 cas, trust null ; 3 records ; 11 signaux / 11 observations / 5 hypothèses (4 validées) ; 0 règle ; 3 connecteurs R0 ; P0+P1+P2 livrés (garde-fous, driver, connecteurs + pipeline évidence), P3–P5 à faire.
+**État au 2026-12-03** : niveau L1, 0 XP, 0 cas, trust null ; 3 records ; 11 signaux / 11 observations / 5 hypothèses (4 validées) ; 0 règle ; 3 connecteurs R0 ; P0+P1+P2 livrés (garde-fous, driver, connecteurs + pipeline évidence), P3–P6 à faire.
 
 **Commandes**
 - `./tools/ci.sh` : tests + secret scan + `aef audit` + `aef doctor`
@@ -39,4 +39,4 @@ This file is guidance only. It is not permission, authority, or technical enforc
 - `evidence/` est content-addressed : l'id commite connecteur/capacité/requête/payload, jamais l'horodatage ; rejouer = `NO_CHANGE`, bytes divergents = conflit.
 - Les connecteurs n'exécutent jamais `aef record` : ils écrivent un brouillon sous `inputs/` que l'opérateur soumet.
 
-**Suite** : P3 banc PyPI/domaines/profils ; P4 signaux réels + règles ; P5 calibration.
+**Suite** : P3 banc PyPI/domaines/profils ; P4 signaux réels + règles ; P5 calibration ; P6 extension OSINT email/téléphone (+ compléments username), après P5, en réutilisant le banc et l'interface connecteur de P3.
