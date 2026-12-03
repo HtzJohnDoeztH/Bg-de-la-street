@@ -19,7 +19,7 @@ This file is guidance only. It is not permission, authority, or technical enforc
 **Identité** : « Bg de la street » = agent OSINT progressif gouverné par AEF 2.0.0 (L1→L5).
 **But** : collecter des preuves OSINT publiques (R0), les versionner, apprendre par signaux, et ne gagner en autonomie que par des promotions signées par l'humain.
 
-**État au 2026-12-03** : niveau L1, 0 XP, 0 cas, trust null ; 3 records ; 11 signaux / 11 observations / 5 hypothèses (4 validées) ; 0 règle ; 6 connecteurs R0 ; P0+P1+P2+P3 livrés (garde-fous, driver, connecteurs + pipeline évidence, banc offline et connecteurs domaine/profil), P4–P6 à faire.
+**État au 2026-12-03** : niveau L1, 0 XP, 0 cas, trust null ; 3 records ; 11 signaux / 11 observations / 5 hypothèses (4 validées) ; 4 règles ; 6 connecteurs R0 ; P0+P1+P2+P3+P4 livrés (garde-fous, driver, connecteurs + pipeline évidence, banc offline, connecteurs domaine/profil et dérivation de règles), P5–P6 à faire.
 
 **Commandes**
 - `./tools/ci.sh` : tests + secret scan + `aef audit` + `aef doctor`
@@ -28,6 +28,7 @@ This file is guidance only. It is not permission, authority, or technical enforc
 - `python3 tools/preflight.py --kind domain --target <domaine> --risk <R0..R4>`
 - `python3 tools/connectors.py list` ; `python3 tools/connectors.py run --connector <id> (--package <nom> [--version V] | --domain <domaine> [--record-type A] | --username <login>) [--dry-run] [--draft-record --context TXT]`
 - `python3 tools/bench.py [--case <id>] [--list] [--json]` (offline, fixtures déterministes)
+- `python3 tools/learn.py status [--json]` ; `python3 tools/learn.py derive-rules (--all|--hypothesis ID) [--dry-run] [--json]`
 - `python3 tools/evidence.py list|show <id>|verify|draft-record <id> --context TXT`
 - `python3 tools/secret_scan.py --all`
 
@@ -41,4 +42,6 @@ This file is guidance only. It is not permission, authority, or technical enforc
 - Les connecteurs n'exécutent jamais `aef record` : ils écrivent un brouillon sous `inputs/` que l'opérateur soumet.
 - Le banc `tools/bench.py` est strictement offline : fixtures JSON sous `bench/fixtures/`, aucun accès réseau, un dossier temporaire par cas.
 
-**Suite** : P4 signaux réels + règles ; P5 calibration ; P6 extension OSINT email/téléphone (+ compléments username), après P5, en réutilisant le banc et l'interface connecteur de P3, puis adaptateurs Mr.Holmes R0 (hors port scanner/install/Tor/PHP) selon `docs/mrholmes-integration.md`.
+**Suite** : P5 calibration ; P6 extension OSINT email/téléphone (+ compléments username), après P5, en réutilisant le banc et l'interface connecteur de P3, puis adaptateurs Mr.Holmes R0 (hors port scanner/install/Tor/PHP) selon `docs/mrholmes-integration.md`.
+
+**Règles actives** : `rule:active-scan-authorization-gate`, `rule:secrets-in-worktree`, `rule:unhashed-root-install`, `rule:vendor-as-read-only-corpus` ; `hypothesis:pin-with-hashes` reste candidate (0 confirmation, pas de validation humaine).

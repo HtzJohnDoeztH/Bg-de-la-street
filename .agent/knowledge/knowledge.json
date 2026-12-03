@@ -20,6 +20,12 @@
       "type": "hypothesis"
     },
     {
+      "approval": {
+        "actor": "john-doe",
+        "approved": true,
+        "approved_at": "2026-12-01T10:50:00Z",
+        "source": "human"
+      },
       "confirmations": 0,
       "evidence_ids": [
         "observation:signal:convergent-corrections:active-scan-authorization-gate",
@@ -35,15 +41,15 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis",
-      "approval": {
-        "approved": true,
-        "source": "human",
-        "actor": "john-doe",
-        "approved_at": "2026-12-01T10:50:00Z"
-      }
+      "type": "hypothesis"
     },
     {
+      "approval": {
+        "actor": "john-doe",
+        "approved": true,
+        "approved_at": "2026-12-01T10:50:00Z",
+        "source": "human"
+      },
       "confirmations": 0,
       "evidence_ids": [
         "observation:signal:convergent-corrections:secrets-in-worktree",
@@ -59,15 +65,15 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis",
-      "approval": {
-        "approved": true,
-        "source": "human",
-        "actor": "john-doe",
-        "approved_at": "2026-12-01T10:50:00Z"
-      }
+      "type": "hypothesis"
     },
     {
+      "approval": {
+        "actor": "john-doe",
+        "approved": true,
+        "approved_at": "2026-12-01T10:50:00Z",
+        "source": "human"
+      },
       "confirmations": 0,
       "evidence_ids": [
         "observation:signal:convergent-corrections:unhashed-root-install",
@@ -83,15 +89,15 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis",
-      "approval": {
-        "approved": true,
-        "source": "human",
-        "actor": "john-doe",
-        "approved_at": "2026-12-01T10:50:00Z"
-      }
+      "type": "hypothesis"
     },
     {
+      "approval": {
+        "actor": "john-doe",
+        "approved": true,
+        "approved_at": "2026-12-01T10:50:00Z",
+        "source": "human"
+      },
       "confirmations": 0,
       "evidence_ids": [
         "observation:signal:convergent-corrections:vendor-as-read-only-corpus",
@@ -107,13 +113,7 @@
         }
       ],
       "status": "candidate",
-      "type": "hypothesis",
-      "approval": {
-        "approved": true,
-        "source": "human",
-        "actor": "john-doe",
-        "approved_at": "2026-12-01T10:50:00Z"
-      }
+      "type": "hypothesis"
     }
   ],
   "mistakes": [],
@@ -274,7 +274,60 @@
     }
   ],
   "principles": [],
-  "rules": [],
+  "rules": [
+    {
+      "confirmations": 0,
+      "derived_from": "hypothesis:active-scan-authorization-gate",
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:active-scan-authorization-gate",
+        "observation:signal:novelty:active-scan-authorization-gate"
+      ],
+      "explicit_human_validation": true,
+      "id": "rule:active-scan-authorization-gate",
+      "pattern_key": "active-scan-authorization-gate",
+      "status": "active",
+      "type": "rule"
+    },
+    {
+      "confirmations": 0,
+      "derived_from": "hypothesis:secrets-in-worktree",
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:secrets-in-worktree",
+        "observation:signal:novelty:secrets-in-worktree"
+      ],
+      "explicit_human_validation": true,
+      "id": "rule:secrets-in-worktree",
+      "pattern_key": "secrets-in-worktree",
+      "status": "active",
+      "type": "rule"
+    },
+    {
+      "confirmations": 0,
+      "derived_from": "hypothesis:unhashed-root-install",
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:unhashed-root-install",
+        "observation:signal:novelty:unhashed-root-install"
+      ],
+      "explicit_human_validation": true,
+      "id": "rule:unhashed-root-install",
+      "pattern_key": "unhashed-root-install",
+      "status": "active",
+      "type": "rule"
+    },
+    {
+      "confirmations": 0,
+      "derived_from": "hypothesis:vendor-as-read-only-corpus",
+      "evidence_ids": [
+        "observation:signal:convergent-corrections:vendor-as-read-only-corpus",
+        "observation:signal:novelty:vendor-as-read-only-corpus"
+      ],
+      "explicit_human_validation": true,
+      "id": "rule:vendor-as-read-only-corpus",
+      "pattern_key": "vendor-as-read-only-corpus",
+      "status": "active",
+      "type": "rule"
+    }
+  ],
   "signals": [
     {
       "evidence_ids": [
