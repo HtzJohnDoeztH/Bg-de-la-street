@@ -1,0 +1,3 @@
+[submodule "vendor/mrholmes"]
+	path = vendor/mrholmes
+	url = https://github.com/Lucksi/Mr.Holmes

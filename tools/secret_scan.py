@@ -56,6 +56,8 @@ def iter_files(paths: list[str], root: Path):
     for raw in paths:
         path = (root / raw).resolve() if not Path(raw).is_absolute() else Path(raw)
         if path.is_dir():
+            if path != root and (path / ".git").exists():
+                continue
             for child in sorted(path.rglob("*")):
                 if child.is_file():
                     yield child

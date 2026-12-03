@@ -33,10 +33,10 @@ This file is guidance only. It is not permission, authority, or technical enforc
 **Invariants**
 - Données publiques uniquement (`policy/scope.json`, R0) ; toute hausse de risque exige une autorisation signée avec `expires_at`.
 - L'agent ne signe jamais une promotion et ne remplit jamais un bloc `approval` ; seul l'utilisateur tape `approve` (ou `--yes` dans un sandbox jetable).
-- `Mr.Holmes/` = corpus tiers en lecture seule, jamais exécuté (sudo/Tor/PHP).
+- `vendor/mrholmes/` (submodule Lucksi/Mr.Holmes, GPLv3) = corpus tiers en lecture seule ; jamais installé/exécuté ; usage éventuel en P6 uniquement via adaptateurs et décision signée (voir `docs/mrholmes-integration.md`).
 - `.agent/records/` est append-only ; l'état passe par les outils, pas par édition manuelle.
 - Le lock AEF est un `flock` : la présence du fichier ne bloque rien, `tools/workspace_lock.py` sonde le verrou réel.
 - `evidence/` est content-addressed : l'id commite connecteur/capacité/requête/payload, jamais l'horodatage ; rejouer = `NO_CHANGE`, bytes divergents = conflit.
 - Les connecteurs n'exécutent jamais `aef record` : ils écrivent un brouillon sous `inputs/` que l'opérateur soumet.
 
-**Suite** : P3 banc PyPI/domaines/profils ; P4 signaux réels + règles ; P5 calibration ; P6 extension OSINT email/téléphone (+ compléments username), après P5, en réutilisant le banc et l'interface connecteur de P3.
+**Suite** : P3 banc PyPI/domaines/profils ; P4 signaux réels + règles ; P5 calibration ; P6 extension OSINT email/téléphone (+ compléments username), après P5, en réutilisant le banc et l'interface connecteur de P3, puis adaptateurs Mr.Holmes R0 (hors port scanner/install/Tor/PHP) selon `docs/mrholmes-integration.md`.
