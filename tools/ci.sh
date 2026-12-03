@@ -15,6 +15,9 @@ fi
 echo "== unit tests"
 "$PYTHON" -m unittest discover -s tests -t . -v
 
+echo "== evidence integrity"
+"$PYTHON" tools/evidence.py verify
+
 echo "== secret scan"
 "$PYTHON" tools/secret_scan.py --all
 
