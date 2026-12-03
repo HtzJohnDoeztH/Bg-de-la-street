@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://pypi.org/pypi/requests/json",
+  "body": {
+    "info": {"name": "requests", "version": "2.32.3"},
+    "releases": {}
+  }
+}

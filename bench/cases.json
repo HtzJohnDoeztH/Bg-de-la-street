@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "pypi-metadata",
+      "connector": "pypi-json-api",
+      "target": {"kind": "package", "value": "requests"},
+      "fixture": "pypi-requests.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://pypi.org/pypi/requests/json",
+        "payload": {
+          "info": {"name": "requests", "version": "2.32.3"},
+          "releases": {}
+        }
+      }
+    },
+    {
+      "id": "osv-package",
+      "connector": "osv-dev",
+      "target": {"kind": "package", "value": "requests"},
+      "fixture": "osv-requests.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://api.osv.dev/v1/query",
+        "payload": {"vulns": []}
+      }
+    },
+    {
+      "id": "github-advisory",
+      "connector": "github-advisories",
+      "target": {"kind": "package", "value": "requests"},
+      "fixture": "github-advisories.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://api.github.com/advisories?ecosystem=pypi&affects=requests&per_page=100",
+        "payload": []
+      }
+    },
+    {
+      "id": "crt-domain",
+      "connector": "crt-sh",
+      "target": {"kind": "domain", "value": "pypi.org"},
+      "fixture": "crt-pypi.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://crt.sh/?q=pypi.org&output=json",
+        "payload": [
+          {"issuer_name": "C=US, O=DigiCert Inc", "name_value": "pypi.org"},
+          {"issuer_name": "C=US, O=Let's Encrypt", "name_value": "www.pypi.org"}
+        ]
+      }
+    },
+    {
+      "id": "dns-domain",
+      "connector": "dns-google",
+      "target": {"kind": "domain", "value": "pypi.org"},
+      "record_type": "MX",
+      "fixture": "dns-pypi-mx.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://dns.google/resolve?name=pypi.org&type=MX",
+        "payload": {
+          "Status": 0,
+          "Answer": [
+            {"name": "pypi.org.", "type": 15, "TTL": 300, "data": "10 mail.pypi.org."}
+          ]
+        }
+      }
+    },
+    {
+      "id": "github-profile",
+      "connector": "github-profile",
+      "target": {"kind": "username", "value": "octocat"},
+      "fixture": "github-octocat.json",
+      "expect": {
+        "status": 200,
+        "final_url": "https://api.github.com/users/octocat",
+        "payload": {
+          "login": "octocat",
+          "id": 583231,
+          "type": "User",
+          "public_repos": 8
+        }
+      }
+    }
+  ]
+}

@@ -93,9 +93,49 @@ class RequestTests(unittest.TestCase):
             connectors.build_request("osv-dev", package="requests", ecosystem="npm")
         self.assertEqual(caught.exception.code, "ecosystem-not-allowed")
 
+    def test_crt_sh_query(self):
+        request = connectors.build_request("crt-sh", domain="PyPI.org.")
+        self.assertEqual(request["method"], "GET")
+        self.assertEqual(request["url"], "https://crt.sh/?q=pypi.org&output=json")
+        self.assertEqual(request["target"], {"kind": "domain", "value": "pypi.org"})
+
+    def test_dns_google_query_and_record_type(self):
+        request = connectors.build_request("dns-google", domain="pypi.org", record_type="mx")
+        self.assertEqual(request["url"], "https://dns.google/resolve?name=pypi.org&type=MX")
+        self.assertEqual(request["target"], {"kind": "domain", "value": "pypi.org"})
+        with self.assertRaises(connectors.ConnectorError) as caught:
+            connectors.build_request("dns-google", domain="pypi.org", record_type="ANY")
+        self.assertEqual(caught.exception.code, "invalid-record-type")
+
+    def test_github_profile_query(self):
+        request = connectors.build_request("github-profile", username="octocat")
+        self.assertEqual(request["url"], "https://api.github.com/users/octocat")
+        self.assertEqual(request["target"], {"kind": "username", "value": "octocat"})
+
+    def test_target_validation(self):
+        for bad in ("-bad", "bad-", "a--b", "a" * 40, "bad/login"):
+            with self.assertRaises(connectors.ConnectorError):
+                connectors.build_request("github-profile", username=bad)
+        for bad in ("example", "http://pypi.org", "pypi..org", "-pypi.org"):
+            with self.assertRaises(connectors.ConnectorError):
+                connectors.build_request("crt-sh", domain=bad)
+        with self.assertRaises(connectors.ConnectorError) as caught:
+            connectors.build_request("crt-sh", package="requests")
+        self.assertEqual(caught.exception.code, "unexpected-target")
+
     def test_declared_connectors(self):
         ids = {row["id"] for row in connectors.describe_connectors()}
-        self.assertEqual(ids, {"osv-dev", "pypi-json-api", "github-advisories"})
+        self.assertEqual(
+            ids,
+            {
+                "osv-dev",
+                "pypi-json-api",
+                "github-advisories",
+                "crt-sh",
+                "dns-google",
+                "github-profile",
+            },
+        )
 
 
 class CollectTests(unittest.TestCase):
@@ -189,6 +229,63 @@ class CollectTests(unittest.TestCase):
         )
         self.assertEqual(result["action"], "CHANGE")
         self.assertEqual(result["status"], 404)
+
+    def test_crt_sh_capture_is_stored(self):
+        result = connectors.collect(
+            self.root, "crt-sh", domain="pypi.org",
+            opener=static_opener(
+                b'[{"name_value": "pypi.org"}]',
+                url="https://crt.sh/?q=pypi.org&output=json",
+            ),
+        )
+        self.assertEqual(result["action"], "CHANGE")
+        self.assertEqual(result["target"], {"kind": "domain", "value": "pypi.org"})
+        self.assertEqual(
+            result["request"]["url"], "https://crt.sh/?q=pypi.org&output=json"
+        )
+        envelope = json.loads((self.root / result["path"]).read_text(encoding="utf-8"))
+        self.assertEqual(envelope["payload"], [{"name_value": "pypi.org"}])
+
+    def test_dns_google_capture_is_stored(self):
+        result = connectors.collect(
+            self.root, "dns-google", domain="pypi.org", record_type="MX",
+            opener=static_opener(
+                b'{"Status": 0, "Answer": []}',
+                url="https://dns.google/resolve?name=pypi.org&type=MX",
+            ),
+        )
+        self.assertEqual(result["action"], "CHANGE")
+        self.assertIn("type=MX", result["request"]["url"])
+        self.assertEqual(result["preflight"], {"url": True, "domain": True})
+
+    def test_github_profile_capture_is_stored(self):
+        result = connectors.collect(
+            self.root, "github-profile", username="octocat",
+            opener=static_opener(
+                b'{"login": "octocat", "id": 583231}',
+                url="https://api.github.com/users/octocat",
+            ),
+        )
+        self.assertEqual(result["action"], "CHANGE")
+        self.assertEqual(result["target"], {"kind": "username", "value": "octocat"})
+        self.assertEqual(result["preflight"], {"url": True})
+        self.assertTrue((self.root / result["path"]).parent.name == "github-profile")
+
+    def test_domain_outside_scope_is_denied_before_fetch(self):
+        def forbidden(request, timeout):
+            raise AssertionError("denied request must not open the network")
+
+        with self.assertRaises(connectors.ConnectorError) as caught:
+            connectors.collect(
+                self.root, "crt-sh", domain="evil.example", opener=forbidden
+            )
+        self.assertEqual(caught.exception.code, "preflight-denied")
+        self.assertFalse((self.root / "evidence").exists())
+
+    def test_target_kind_mismatch_is_refused(self):
+        with self.assertRaises(connectors.ConnectorError) as caught:
+            connectors.collect(self.root, "crt-sh", package="requests")
+        self.assertEqual(caught.exception.code, "unexpected-target")
 
     def test_draft_record_end_to_end(self):
         result = connectors.collect(

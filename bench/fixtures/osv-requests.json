@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://api.osv.dev/v1/query",
+  "body": {"vulns": []}
+}

@@ -1,0 +1,6 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://api.github.com/advisories?ecosystem=pypi&affects=requests&per_page=100",
+  "body": []
+}

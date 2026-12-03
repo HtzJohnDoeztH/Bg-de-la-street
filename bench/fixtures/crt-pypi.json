@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://crt.sh/?q=pypi.org&output=json",
+  "body": [
+    {"issuer_name": "C=US, O=DigiCert Inc", "name_value": "pypi.org"},
+    {"issuer_name": "C=US, O=Let's Encrypt", "name_value": "www.pypi.org"}
+  ]
+}

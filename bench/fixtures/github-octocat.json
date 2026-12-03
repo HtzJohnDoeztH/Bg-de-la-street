@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://api.github.com/users/octocat",
+  "body": {
+    "login": "octocat",
+    "id": 583231,
+    "type": "User",
+    "public_repos": 8
+  }
+}

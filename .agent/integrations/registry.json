@@ -38,6 +38,45 @@
       ],
       "id": "pypi-json-api",
       "status": "available"
+    },
+    {
+      "capabilities": [
+        {
+          "available": true,
+          "id": "certificate-transparency",
+          "operation": "list public certificate log entries",
+          "reversible": true,
+          "risk": "R0"
+        }
+      ],
+      "id": "crt-sh",
+      "status": "available"
+    },
+    {
+      "capabilities": [
+        {
+          "available": true,
+          "id": "dns-records",
+          "operation": "resolve public DNS records",
+          "reversible": true,
+          "risk": "R0"
+        }
+      ],
+      "id": "dns-google",
+      "status": "available"
+    },
+    {
+      "capabilities": [
+        {
+          "available": true,
+          "id": "profile-metadata",
+          "operation": "fetch public profile metadata",
+          "reversible": true,
+          "risk": "R0"
+        }
+      ],
+      "id": "github-profile",
+      "status": "available"
     }
   ]
 }

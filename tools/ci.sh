@@ -15,6 +15,9 @@ fi
 echo "== unit tests"
 "$PYTHON" -m unittest discover -s tests -t . -v
 
+echo "== offline connector bench"
+"$PYTHON" tools/bench.py
+
 echo "== evidence integrity"
 "$PYTHON" tools/evidence.py verify
 

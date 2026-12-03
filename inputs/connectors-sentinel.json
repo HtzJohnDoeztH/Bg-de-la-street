@@ -35,6 +35,42 @@
           "reversible": true
         }
       ]
+    },
+    {
+      "id": "crt-sh",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "certificate-transparency",
+          "operation": "list public certificate log entries",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
+    },
+    {
+      "id": "dns-google",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "dns-records",
+          "operation": "resolve public DNS records",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
+    },
+    {
+      "id": "github-profile",
+      "status": "available",
+      "capabilities": [
+        {
+          "id": "profile-metadata",
+          "operation": "fetch public profile metadata",
+          "risk": "R0",
+          "reversible": true
+        }
+      ]
     }
   ]
 }

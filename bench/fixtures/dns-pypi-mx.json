@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "content_type": "application/json",
+  "final_url": "https://dns.google/resolve?name=pypi.org&type=MX",
+  "body": {
+    "Status": 0,
+    "Answer": [
+      {"name": "pypi.org.", "type": 15, "TTL": 300, "data": "10 mail.pypi.org."}
+    ]
+  }
+}
